@@ -23,7 +23,7 @@
 #
 # WHEN IT WON'T HELP
 #   - Low-volume or highly variable prompts where the cache expires between calls
-#   - Cache TTL is 5 minutes by default. Use type="persistent" for 1-hour TTL
+#   - Cache TTL is 5 minutes by default. Add "ttl": "1h" for a 1-hour TTL
 #     (billed at 2x input on write, still 0.10x on read)
 #
 # USAGE

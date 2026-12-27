@@ -13,8 +13,8 @@
 # WHAT THIS DOES
 #   Instead of asking for a narrative analysis (verbose, expensive), this
 #   pattern asks for a compact JSON object with a fixed schema. Reducing
-#   average output from 2,000 to 800 tokens saves $0.003 per call.
-#   At 10M calls/month that is $30K annually from a two-hour change.
+#   average output from 2,000 to 800 tokens saves $0.018 per call.
+#   At 10M calls/month that is $180K a month from a two-hour change.
 #
 # WHEN TO USE IT
 #   - Any downstream step that only needs structured data, not prose
