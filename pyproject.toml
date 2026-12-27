@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-cost-anatomy"
+version = "1.0.1"
+description = "Understand, attribute, and trim AI token spend with the Anthropic API."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Shannon Eldridge-Kuehn" }]
+dependencies = ["anthropic>=0.25.0", "voyageai>=0.2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+otel = ["opentelemetry-api>=1.24.0", "opentelemetry-sdk>=1.24.0"]
+
+[tool.setuptools]
+packages = ["token_cost_anatomy"]
+package-dir = { "token_cost_anatomy" = "src" }

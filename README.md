@@ -25,6 +25,7 @@ token-cost-anatomy/
 │   └── test_offline.py          # Offline unit tests - no API key required
 ├── docs/
 │   └── fine-tuning-and-infra.md # Notes on fine-tuning and inference infra buckets
+├── pyproject.toml
 ├── requirements.txt
 ├── .gitignore
 └── LICENSE
@@ -59,7 +60,7 @@ data. Your actual mix depends on your workload.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/yourusername/token-cost-anatomy.git
+git clone https://github.com/sbkuehn/token-cost-anatomy.git
 cd token-cost-anatomy
 
 # 2. Create and activate a virtual environment
@@ -67,8 +68,8 @@ python3 -m venv .venv
 source .venv/bin/activate        # macOS / Linux
 # .venv\Scripts\activate         # Windows
 
-# 3. Install dependencies
-pip install -r requirements.txt
+# 3. Install the package and its test tools
+pip install -e ".[dev]"
 
 # 4. Set your API keys
 export ANTHROPIC_API_KEY=your_anthropic_key_here
@@ -144,7 +145,7 @@ The first call writes the cache at 1.25x the normal input rate. The break-even
 is two calls. Every call after that is savings.
 
 **Cache TTL:**
-Default is 5 minutes (`"type": "ephemeral"`). Set `"type": "persistent"` in
+Default is 5 minutes (`"type": "ephemeral"`). Add `"ttl": "1h"` to
 `cache_control` for a 1-hour TTL, billed at 2x input on write.
 
 **When it won't help:**
@@ -169,8 +170,8 @@ print(f"${signal.estimated_monthly_waste_usd:,.2f}")
 
 **How it works:**
 Constrains output by asking for a compact JSON schema instead of narrative prose.
-Reducing average output from 2,000 to 800 tokens saves $0.003 per call. At
-10M calls/month that is $30K annually from a two-hour change.
+Reducing average output from 2,000 to 800 tokens saves $0.018 per call. At
+10M calls/month that is $180K a month from a two-hour change.
 
 **Tuning `max_tokens`:**
 Set it to the realistic maximum size your schema can produce. Too low truncates
