@@ -59,7 +59,7 @@ def cache_set(content_hash: str, vector: list[float]) -> None:
 
 def get_embedding_with_cache(
     text: str,
-    model: str = "voyage-3",
+    model: str = "voyage-4",
 ) -> tuple[list[float], bool]:
     """
     Returns the embedding for text, using the cache when possible.
@@ -87,7 +87,7 @@ def get_embedding_with_cache(
 
 def embed_corpus(
     documents: list[str],
-    model: str = "voyage-3",
+    model: str = "voyage-4",
 ) -> dict:
     """
     Embeds a list of documents, skipping any already in cache.
