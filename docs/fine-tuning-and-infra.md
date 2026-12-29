@@ -1,6 +1,6 @@
 # Fine-tuning and Inference Infrastructure Notes
 
-> Author: Shannon Eldridge-Kuehn | Cloudy Musings | shankuehn.io
+> Author: Shannon Eldridge-Kuehn | Wrong Roads Worth Taking | wrongroadsworthtaking.com
 
 This document covers the two token cost buckets without dedicated source files
 in this repo: fine-tuning tokens (12%) and inference infrastructure (10%).

@@ -4,7 +4,7 @@
 #
 # Project : Token Cost Anatomy
 # Author  : Shannon Eldridge-Kuehn
-# Blog    : https://shankuehn.io
+# Blog    : https://wrongroadsworthtaking.com
 # Created : 2026-07-09
 # Version : 1.0.0
 # License : MIT
@@ -62,7 +62,7 @@ RESOURCE_PAYLOADS = [
 def run():
     print("=" * 60)
     print("  Token Cost Anatomy - Example Pipeline")
-    print("  Author: Shannon Eldridge-Kuehn | shankuehn.io")
+    print("  Author: Shannon Eldridge-Kuehn | wrongroadsworthtaking.com")
     print("=" * 60)
     print()
 
