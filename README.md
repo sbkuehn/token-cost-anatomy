@@ -1,7 +1,9 @@
 # token-cost-anatomy
 
 > Companion code for **Token Cost Anatomy: The Five-Headed Bill Nobody Budgeted For**
-> Published on [Cloudy Musings](https://shankuehn.io) by Shannon Eldridge-Kuehn
+> Published on [Wrong Roads Worth Taking](https://wrongroadsworthtaking.com) by Shannon Eldridge-Kuehn
+>
+> Also used in [Model Selection Is the New Instance Sizing](https://wrongroadsworthtaking.com/post/model-selection-is-the-new-instance-sizing/)
 
 Python utilities for understanding, attributing, and optimizing AI token spend
 with the Anthropic Claude API. Built for FinOps practitioners who want actionable
@@ -278,7 +280,7 @@ Verify current pricing: https://www.anthropic.com/pricing
 
 **Shannon Eldridge-Kuehn**
 Principal Solutions Engineer at [AHEAD](https://www.ahead.com)
-Blog: [Cloudy Musings](https://shankuehn.io)
+Blog: [Wrong Roads Worth Taking](https://wrongroadsworthtaking.com)
 
 ---
 

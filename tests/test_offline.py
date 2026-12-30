@@ -4,7 +4,7 @@
 #
 # Project : Token Cost Anatomy
 # Author  : Shannon Eldridge-Kuehn
-# Blog    : https://shankuehn.io
+# Blog    : https://wrongroadsworthtaking.com
 # Created : 2026-07-09
 # Version : 1.0.0
 # License : MIT
