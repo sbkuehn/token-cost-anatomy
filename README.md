@@ -279,7 +279,7 @@ Verify current pricing: https://www.anthropic.com/pricing
 ## Author
 
 **Shannon Eldridge-Kuehn**
-Principal Solutions Engineer at [AHEAD](https://www.ahead.com)
+Principal Cloud & AI Architect at [Myriad360](https://www.myriad360.com)
 Blog: [Wrong Roads Worth Taking](https://wrongroadsworthtaking.com)
 
 ---
