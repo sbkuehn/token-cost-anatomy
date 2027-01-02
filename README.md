@@ -1,4 +1,4 @@
-# token-cost-anatomy
+# Token Cost Anatomy
 
 > Companion code for **Token Cost Anatomy: The Five-Headed Bill Nobody Budgeted For**
 > Published on [Wrong Roads Worth Taking](https://wrongroadsworthtaking.com) by Shannon Eldridge-Kuehn
